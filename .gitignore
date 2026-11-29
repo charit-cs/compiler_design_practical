@@ -30,6 +30,8 @@ dist/
 Thumbs.db
 desktop.ini
 
+VIVA_QUESTIONS.md
+
 # Logs and temporary files
 *.log
 *.tmp
